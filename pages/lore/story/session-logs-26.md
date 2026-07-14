@@ -7,7 +7,10 @@ Aisha and Clawdia, it turns out had been sent by the Alliance council to back th
 
 The party managed to go back and forth on the sending stones (The Vodastone Network - credit Stuart) and a daring escape was conducted. A giant snake (so inconspicuous), a tiefling bard hurriedly trying to paint herself as an egg, and several completely undisguised people I guess just walking along singing "don't be suspicious" directly in front of all the people in the temple somehow passed all the stealth and deception checks to get to the prison. They bust out everyone and then confronted the head honchos holding Varram, because why not.
 
-They essentially pulled a Misha/Bugs Bunny style "I'm your boss, this is a random inspection", and ended up walking out (with Varram in tow) after deciding the Pool of Divination looked icky. I didn't say this in session but the battle with Chuth ended in the late afternoon early evening, meaning as you came out of the temple it has started to get fully dark - you are late into the night now. The GM writing these session notes then stared at the ceiling for a while...
+They essentially pulled a Misha/Bugs Bunny style "I'm your boss, this is a random inspection", and ended up walking out (with Varram in tow) after deciding the Pool of Divination looked icky. I didn't say this in session but the battle with Chuth ended in the late afternoon early evening, meaning as they came out of the temple it was starting to get fully dark - they were late into the night by the time they decided to take a rest. The GM writing these session notes then stared at the ceiling for a while...
 
 **Countdown to the arrival of the Metallic Dragon Council Ambassador in Waterdeep: 5 days (and a bit I guess)**
 
+## 30/06/2026
+
+After leaving the Yuan-ti temple (but essentially leaving the nest intact and functional) the party met with the strange gnome again in the devastation left in the wake of their dragon battle. She told them she was helping them return to the capital city of the Misty Forest - not a lie, but she didn't tell them she was opening the portal system directly into the bedrom of the Regent Prince's bedroom. The gang landed, to the sleeping Prince's horror, covered in gore lugging his dead brother's corpse. 
