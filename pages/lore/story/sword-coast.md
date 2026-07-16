@@ -1,6 +1,6 @@
-# The Sword Coast Arc – 27 Tarsakh to ‘Present’ DR 
+# The Sword Coast Arc – 27 Mirtul to 26 Flamerule DR 
 
-## 27 Tarsakh 1489 DR - First Time in Waterdeep 
+## 27 Mirtul 1489 DR - First Time in Waterdeep 
 -	Landed just outside the South Gate of Waterdeep and see wanted posters that Elenya recognises and that looks a lot like a Elenya (Edith), Party decides to take Elenya into the City of Splendours in disguise 
     * Do some shopping and gather intel on what has been happening in the city. 
     * Discover that Edith has been linked to a smuggling operation that was busted by the Waterdeep Guards and is thought to be connected to the Cult of the Dragon – Party decides to look for her and find her in The Storm’s Front
@@ -12,7 +12,7 @@
     * Random guy’s surviving friend was amongst the cultists there, was not great
     * The party managed by some miraculous Charisma rolls to get hired on to the Caravan by bypassing Ardred Briferhew (the guy in charge of hiring wagon escorts) and impressing Onthar Frume, an older Paladin of the Order of the Gauntlet who was escorting the caravan to spy on the mission (the party did not know this at the time).
 
-## 3 Mirtul 1489 DR - On the Road 
+## 3 Kythorn 1489 DR - On the Road 
 -	Party discovered the connection to the Red Wizards of Thay is deeper than expected and are introduced to Azbara Jos, a male human and Red Wizard, who seems to position himself as in charge there. They seem comfortable enough to not hide their identity too much, though they don’t lord it over people either. 
 -	Party connect with Jamna Gleamsilver, a female gnome and member of the Zhentarim. She saves their lives from a shoddy attempt at assassination by bone shards in porridge. 
 -	Party plan a heist of the caravan’s treasure partly to see what’s in there and partly because they cannot be trusted around other people’s things. It goes wrong, they narrowly escape undetected and then join the search for the culprits. They recovered the Black and White dragon masks, amongst other things probably.
@@ -20,7 +20,7 @@
 -	While Iris comes to terms with the guilt and the caravan takes stock of what is lost, Hirsch finds an abandoned Goliath baby in a cliff side bird nest. Hirsch has felt lost for a while and decides he needs to find his people to help raise the baby, he names her Reh (pronounced Ray like ‘ray of sunshine’). For full scene see Hirsch Mat Leave
     * Cassyt takes them to a secluded Goliath community where she promises to protect them.
 -	The party continue to Castle Naerytar, but get split from the caravan when they get close 
-3 Flamerule 1489 DR - Castle Naerytar (Mere of Dead Men)
+## 3 Flamerule 1489 DR - Castle Naerytar (Mere of Dead Men)
 -	Spent some time getting the lay of the land and spying on the factions around (lizardfolk, bullywugs, cultists). Party get a good idea of the tensions.
 -	Once entering the castle they meet Geoff who is the righthand bullywug of Pharblax Splattergoo. Elenya hits it off with Geoff and, due to them having intercourse, the party are able to convince Geoff to turn on Pharblax and the cult to make an alliance with the lizardfolk to take the castle. 
     * The party learn of Rezmir a half-dragon Cult of the Dragon member (the Black Wyrm Speaker), not currently at the castle. Creswinda senses the presence of 2 black dragons in the vicinity only one is known about. Rezmir or one of the dragons seemed to be arriving later.

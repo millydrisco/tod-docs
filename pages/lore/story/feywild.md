@@ -1,4 +1,4 @@
-# The Feywild Arc - 6 Ches to 26 Tarsakh 1489 DR
+# The Feywild Arc - 6 Tarsakh to 26 Mirtul 1489 DR
 
 ## Aurora’s Quest – Side Quest 1
 -	Entered the Feywild to meet Aurora, Lady of the Summer Court worried about the state of balance over the two courts – the party hoped that they could bargain with the fey to restore the Weave but alas if their magic was also unbalanced that seemed unlikely that they could help. 
