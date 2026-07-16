@@ -1,4 +1,4 @@
-# The Phlan Arc: 26 Alturiak to 5 Ches 1489 (Dale Reckoning)
+# The Phlan Arc: 26 Ches to 5 Tarsakh 1489 (Dale Reckoning)
 
 ## Player Characters
 
@@ -10,7 +10,7 @@
 | Hirsch | Alex |  
 | Mardred | Polly |
 
- ## 26 Alturiak - Valhingen Graveyard
+ ## 26 Ches - Valhingen Graveyard
  
  Five strangers met at the entrance to Valhingen Graveyard, answering the call of Doomguide Yorvir Glandon from various handbills posted around the City of Phlan - far to the East of Faerûn in the Forgotten Realms. 
  
@@ -38,7 +38,7 @@ Rifling through the belongings and documents he tried to hide and burn - the gro
 
 They discovered that the Pool of Radiance was likely located under Valjevo Keep, and there are extensive maps and calculations left behind from the cultist and Rorreth himself which they took to the Doomguide when they reported that the catacombs were now clear of undead. The Doomguide takes them through a door and tunnel to speak to the Lord Sage of Phlan about the Pool of Radiance resurgent...
 
-## 28 Alturiak - Meeting with the Lord Sage 
+## 28 Ches - Meeting with the Lord Sage 
 
 Doomguide Glandon led the party through tunnels to the City of Phlan, coming through a secret passageway into the office of the Lord Sage of Phlan. The Lord Sage was old but shows signs of vigour as a Half-Elf and when introduced to the party was pre-occupied by missing scrolls and tomes in the Mantor's Library, though when he finally noticed the group of adventurers - my, did he take a shine to Anguish. The group tell the Lord Sage of the Cult of the Dragon's plans to find the Pool of Radiance, though missed out the parts where the pool may lie within the walls of the city. Creswinda and Hirsch find themselves mistrusting the Lord Sage slightly, though whether this was natural mistrust of everyone, or mistrust of the person himself was not ascertained fully. The Lord Sage offered a gold reward for assistance in helping track down the remaining thief of the missing tomes from the library - as well informing the party that the tomes and the thief himself may help them in tracking down those who are looking for the Pool - he offers the help of the Scribe Master, Cassra Brandywine.
 
@@ -66,14 +66,14 @@ The Party visited the tavern nearing the end of the day, first speaking to Imiza
 
 Fat Mar, or Markoth Hasselpond for those who cared to ask, was a bright portly older man with wine marked nose and cheeks and a warm disposition. He took the adventurers to a table and told them all about the best ways to get to the Dragonspine mountains and the best breakfasts to get in town - he grows fond of the party and asks that they stay at the tavern overnight before going off on their quest in the morning. The group do stay and Cassyt has her first taste of alcohol while a local troupe of bards play on into the night - Anguish begins the tradition of Cassyt wearing booty shorts by cutting her leather armour trousers down to basically crotch level.
 
-## 29 Alturiak - The Trip to Dragonspine
+## 29 Ches - The Trip to Dragonspine
 The morning after the night before - the party were worse for wear but collected their ordered gear from the merchants across town and set off following the map in Ellison's journal.
 
 ### Crocodile Attack...?
 -	This was the first instance of Elenya’s conversion routine, the party were travelling by the River Phlan and noticed they were being watched by crocodiles in the water. Rather than waiting to be attacked outright, Elenya cast light on her shield and began to proselytise to the crocs…and it worked. This began the mass conversion of non-humanoid reptiles in the Moonsea region.
 -	They aided in their journey to the foot of the Dragonspine Mountains as the party then surfed on the back of crocodiles. This cuts a two day journey down to one day, they do camp for the night but have relatively few issues. 
 
-## 30 Alturiak - The Temple of the Scale 
+## 30 Ches - The Temple of the Scale 
 -	They reach the foot of the mountain range to find a bunch of kobolds waiting to ambush anyone who approaches them, they deal with this by yelling that they can see them. The Kobolds also get converted to Pelor, Elenya is on a roll. They tell the party that Spernik is inside what is the old Temple of the Scale, that used to be inhabited by the druids of the Circle of the Red Scale. They were also pretty much all called Jeff, this was the beginning of the inside joke of Jeff. I hate this part of the campaign for this reason. They agree to help the party.
 -	Inside, the party pretty much used the Kobolds to test the traps and yet the kobolds still trusted them and loved them in the end. With one of the Jeffs inviting them to their colony up in the mountains (they never went) and promising to name one of their children after each of them. 
 -	They killed Spernik, but learned the following in the process: 
@@ -82,7 +82,7 @@ The morning after the night before - the party were worse for wear but collected
     * They managed to break into the reliquary and had to fight the Wight of Scalebinder Skovac of the Circle of the Scale, but they won there too. 
 -	The party returned to Phlan via Croc-surfing again because why not. 
 
-## 1 Ches - Back in Phlan 
+## 1 Tarsakh - Back in Phlan 
 -	The party are summoned back to the Mantor’s Library by Cassra as there have been more thefts and the Knight Aleyd Burral of the Black Fist has made it clear that it will not be made a priority for her. She tells them:
 
 -   Thefts are not uncommon; except they are happening every two days and only from people who reside and work in the library. Nothing of value is being stolen – except valuable books, which points to very particular thieves. The books stolen were:
